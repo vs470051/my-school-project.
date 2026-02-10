@@ -1,0 +1,17 @@
+// Welcome message when page loads
+window.onload = function () {
+    console.log("School App Loaded");
+};
+
+// Button functions
+function addHomework() {
+    alert("Add Homework page coming soon!");
+}
+
+function viewTasks() {
+    alert("View Tasks page coming soon!");
+}
+
+function openProfile() {
+    alert("Profile page coming soon!");
+}
